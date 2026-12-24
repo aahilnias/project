@@ -1,0 +1,104 @@
+ticket_id,device_id,device_type,department,cpu_usage_percent,ram_usage_percent,storage_usage_percent,status,issue_type,priority,resolution_time_hours
+IT001,PC-001,Printer,IT,90.0,23.0,30.0,Online,Access issue,Medium,43.0
+IT002,PC-002,Printer,Operations,9.0,68.0,21.0,Online,Software error,Critical,41.0
+IT003,PC-003,Server,Marketing,70.0,10.0,94.0,Maintenance,,Low,0.0
+IT004,PC-004,Router,Operations,68.0,90.0,66.0,Online,Slow performance,Medium,7.0
+IT005,PC-005,Desktop,IT,61.0,72.0,25.0,Online,,Low,0.0
+IT006,PC-006,Laptop,HR,44.0,80.0,11.0,Online,Access issue,Medium,71.0
+IT007,PC-007,Printer,Finance,64.0,25.0,92.0,Maintenance,,Low,0.0
+IT008,PC-008,Desktop,IT,58.0,71.0,70.0,Online,Slow performance,Medium,32.0
+IT009,PC-009,Printer,Operations,22.0,18.0,45.0,Online,Network issue,Critical,54.0
+IT010,PC-010,Server,IT,97.0,48.0,85.0,Online,Access issue,High,63.0
+IT011,PC-011,Desktop,Operations,53.0,68.0,51.0,Online,Slow performance,Medium,25.0
+IT012,PC-012,Desktop,Finance,45.0,70.0,58.0,Online,Network issue,High,50.0
+IT013,PC-013,Desktop,Operations,47.0,22.0,66.0,Online,Slow performance,Medium,13.0
+IT014,PC-014,Router,Sales,24.0,19.0,70.0,Online,Hardware fault,Low,34.0
+IT015,PC-015,Server,IT,91.0,78.0,58.0,Online,Network issue,Low,41.0
+IT016,PC-016,Printer,Sales,92.0,46.0,39.0,Online,Hardware fault,Low,12.0
+IT017,PC-017,Printer,Finance,61.0,31.0,98.0,Offline,Access issue,High,39.0
+IT018,PC-018,Laptop,IT,50.0,57.0,65.0,Offline,,Low,0.0
+IT019,PC-019,Desktop,Sales,28.0,31.0,32.0,Online,,Low,0.0
+IT020,PC-020,Laptop,Marketing,79.0,28.0,39.0,Online,Network issue,High,60.0
+IT021,PC-021,Server,Marketing,41.0,96.0,79.0,Online,Slow performance,High,21.0
+IT022,PC-022,Laptop,Sales,59.0,98.0,42.0,Online,Slow performance,Medium,59.0
+IT023,PC-023,Server,Marketing,18.0,40.0,58.0,Online,,Low,0.0
+IT024,PC-024,Router,Finance,89.0,60.0,45.0,Online,Slow performance,High,2.0
+IT025,PC-025,Router,Operations,68.0,46.0,39.0,Offline,Hardware fault,Critical,46.0
+IT026,PC-026,Desktop,Sales,89.0,97.0,27.0,Online,Network issue,High,13.0
+IT027,PC-027,Laptop,Operations,51.0,26.0,21.0,Online,,Low,0.0
+IT028,PC-028,Server,HR,21.0,79.0,56.0,Online,,Low,0.0
+IT029,PC-029,Router,Marketing,42.0,53.0,24.0,Online,Slow performance,Low,60.0
+IT030,PC-030,Laptop,Sales,97.0,96.0,60.0,Maintenance,,Low,0.0
+IT031,PC-031,Router,Operations,20.0,68.0,57.0,Offline,Slow performance,Low,34.0
+IT032,PC-032,Router,Sales,34.0,70.0,13.0,Online,Slow performance,Medium,72.0
+IT033,PC-033,Server,Marketing,94.0,48.0,93.0,Online,Hardware fault,Low,53.0
+IT034,PC-034,Laptop,IT,68.0,24.0,22.0,Maintenance,,Low,0.0
+IT035,PC-035,Desktop,Sales,94.0,79.0,63.0,Online,Hardware fault,Medium,20.0
+IT036,PC-036,Printer,IT,9.0,98.0,57.0,Offline,Network issue,High,28.0
+IT037,PC-037,Printer,Sales,52.0,79.0,92.0,Online,Slow performance,Medium,46.0
+IT038,PC-038,Laptop,Marketing,16.0,94.0,37.0,Online,Slow performance,Low,3.0
+IT039,PC-039,Laptop,Operations,31.0,18.0,80.0,Online,Software error,Low,27.0
+IT040,PC-040,Router,IT,23.0,86.0,10.0,Offline,,Low,0.0
+IT041,PC-041,Server,IT,27.0,24.0,94.0,Online,Hardware fault,Low,4.0
+IT042,PC-042,Desktop,HR,80.0,51.0,12.0,Offline,,Low,0.0
+IT043,PC-043,Desktop,Marketing,72.0,24.0,18.0,Online,,Low,0.0
+IT044,PC-044,Printer,Marketing,69.0,38.0,88.0,Online,Slow performance,Medium,6.0
+IT045,PC-045,Router,Finance,12.0,71.0,61.0,Online,,Low,0.0
+IT046,PC-046,Printer,Finance,15.0,51.0,87.0,Online,Network issue,Critical,19.0
+IT047,PC-047,Laptop,Operations,75.0,51.0,58.0,Online,,Low,0.0
+IT048,PC-048,Router,Finance,94.0,24.0,93.0,Online,Network issue,High,71.0
+IT049,PC-049,Desktop,Marketing,56.0,63.0,22.0,Maintenance,Slow performance,Medium,41.0
+IT050,PC-050,Printer,HR,92.0,70.0,18.0,Online,,Low,0.0
+IT051,PC-051,Laptop,Sales,52.0,26.0,81.0,Online,Hardware fault,Low,8.0
+IT052,PC-052,Router,Marketing,50.0,95.0,64.0,Online,Access issue,High,7.0
+IT053,PC-053,Server,HR,24.0,94.0,71.0,Online,Network issue,Medium,29.0
+IT054,PC-054,Laptop,IT,78.0,38.0,64.0,Online,Slow performance,Low,72.0
+IT055,PC-055,Router,Sales,93.0,44.0,13.0,Online,Network issue,Low,24.0
+IT056,PC-056,Server,Finance,28.0,28.0,82.0,Online,Software error,Medium,52.0
+IT057,PC-057,Laptop,Finance,16.0,77.0,37.0,Online,,Low,0.0
+IT058,PC-058,Printer,Sales,46.0,82.0,86.0,Online,Slow performance,Medium,11.0
+IT059,PC-059,Laptop,Finance,91.0,20.0,44.0,Offline,,Low,0.0
+IT060,PC-060,Printer,IT,32.0,75.0,24.0,Online,Network issue,Medium,45.0
+IT061,PC-061,Printer,Operations,67.0,77.0,95.0,Online,,Low,0.0
+IT062,PC-062,Server,Operations,12.0,10.0,36.0,Online,,Low,0.0
+IT063,PC-063,Server,IT,46.0,25.0,10.0,Offline,Access issue,High,64.0
+IT064,PC-064,Printer,Sales,34.0,74.0,81.0,Online,,Low,0.0
+IT065,PC-065,Server,Finance,60.0,12.0,68.0,Offline,,Low,0.0
+IT066,PC-066,Laptop,Sales,86.0,63.0,47.0,Online,Hardware fault,Medium,15.0
+IT067,PC-067,Printer,Operations,63.0,98.0,56.0,Online,,Low,0.0
+IT068,PC-068,Laptop,Marketing,72.0,20.0,60.0,Online,Slow performance,Medium,40.0
+IT069,PC-069,Server,Finance,70.0,91.0,24.0,Offline,,Low,0.0
+IT070,PC-070,Router,Sales,87.0,28.0,40.0,Maintenance,Slow performance,Medium,14.0
+IT071,PC-071,Desktop,HR,88.0,19.0,32.0,Online,,Low,0.0
+IT072,PC-072,Printer,Sales,77.0,92.0,91.0,Online,Slow performance,Medium,42.0
+IT073,PC-073,Server,Marketing,85.0,48.0,45.0,Online,,Low,0.0
+IT074,PC-074,Router,IT,64.0,67.0,14.0,Online,,Low,0.0
+IT075,PC-075,Laptop,Finance,83.0,86.0,74.0,Online,Slow performance,High,50.0
+IT076,PC-076,Printer,Finance,62.0,83.0,93.0,Maintenance,Network issue,High,25.0
+IT077,PC-077,Server,Marketing,18.0,53.0,20.0,Online,Network issue,Critical,65.0
+IT078,PC-078,Desktop,Marketing,72.0,76.0,88.0,Online,,Low,0.0
+IT079,PC-079,Desktop,IT,91.0,86.0,16.0,Maintenance,Slow performance,Medium,43.0
+IT080,PC-080,Laptop,Marketing,41.0,42.0,94.0,Online,,Low,0.0
+IT081,PC-081,Router,HR,49.0,49.0,93.0,Online,Hardware fault,Medium,51.0
+IT082,PC-082,Desktop,Marketing,87.0,52.0,26.0,Maintenance,Network issue,Medium,68.0
+IT083,PC-083,Laptop,IT,44.0,33.0,37.0,Online,Network issue,Medium,44.0
+IT084,PC-084,Printer,HR,14.0,47.0,22.0,Maintenance,,Low,0.0
+IT085,PC-085,Router,Finance,89.0,53.0,89.0,Offline,Software error,High,17.0
+IT086,PC-086,Router,Operations,26.0,66.0,15.0,Online,Slow performance,High,53.0
+IT087,PC-087,Server,IT,62.0,39.0,78.0,Online,Network issue,Medium,31.0
+IT088,PC-088,Server,HR,52.0,96.0,83.0,Offline,Access issue,Critical,57.0
+IT089,PC-089,Printer,Marketing,25.0,35.0,87.0,Offline,Software error,Medium,18.0
+IT090,PC-090,Server,IT,75.0,23.0,76.0,Online,,Low,0.0
+IT091,PC-091,Laptop,IT,62.0,75.0,28.0,Offline,,Low,0.0
+IT092,PC-092,Printer,Marketing,49.0,13.0,63.0,Maintenance,,Low,0.0
+IT093,PC-093,Laptop,Finance,52.0,38.0,13.0,Online,Slow performance,Medium,41.0
+IT094,PC-094,Laptop,HR,9.0,46.0,70.0,Online,Hardware fault,High,18.0
+IT095,PC-095,Printer,IT,32.0,29.0,80.0,Online,Slow performance,Low,68.0
+IT096,PC-096,Printer,IT,20.0,16.0,40.0,Online,,Low,0.0
+IT097,PC-097,Printer,Marketing,81.0,78.0,12.0,Online,Network issue,Low,66.0
+IT098,PC-098,Router,Marketing,5.0,88.0,55.0,Online,,Low,0.0
+IT099,PC-099,Desktop,Operations,51.0,18.0,77.0,Online,Network issue,High,70.0
+IT100,PC-100,Router,Marketing,10.0,91.0,59.0,Online,Software error,Low,48.0
+IT00345,pc1234,desktop,marketing,0.00103,0.00431131,0.0013131,online,,,0.0
+IT00345,pc1234,desktop,marketing,0.00103,0.00431131,0.0013131,online,isd,dasdad,0.0
+IT004,pc1234,desktop,marketing,0.00103,0.00431131,0.0013131,online,isd,dasdad,0.0

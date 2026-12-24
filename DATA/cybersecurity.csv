@@ -1,0 +1,101 @@
+event_id,date,attack_type,source_ip,country,severity,protocol,status,attempts,response_time_min
+SEC001,2026-05-06,Port Scanning,192.168.3.36,Singapore,Low,HTTPS,Resolved,140,23
+SEC002,2026-04-22,DDoS,192.168.3.130,Germany,Medium,HTTPS,Blocked,144,51
+SEC003,2026-04-23,Port Scanning,192.168.7.151,India,High,HTTPS,Investigating,41,179
+SEC004,2026-06-22,SQL Injection,192.168.1.24,United Kingdom,Medium,HTTPS,Blocked,92,89
+SEC005,2026-08-24,DDoS,192.168.8.32,United Kingdom,Medium,HTTPS,Blocked,142,76
+SEC006,2026-07-05,Ransomware,192.168.9.50,Singapore,High,HTTPS,Resolved,12,170
+SEC007,2026-04-30,Brute Force,192.168.1.98,India,High,FTP,Successful,94,42
+SEC008,2026-12-16,Malware,192.168.10.19,Germany,Medium,HTTP,Investigating,137,63
+SEC009,2026-11-24,Brute Force,192.168.8.57,Singapore,Medium,SSH,Blocked,15,59
+SEC010,2026-05-18,Ransomware,192.168.1.55,Germany,Low,SSH,Blocked,55,168
+SEC011,2026-08-23,SQL Injection,192.168.2.68,United States,Medium,HTTP,Resolved,144,138
+SEC012,2026-10-26,Malware,192.168.6.93,United States,High,HTTP,Blocked,131,127
+SEC013,2026-03-20,Phishing,192.168.10.41,Canada,High,FTP,Resolved,17,99
+SEC014,2026-05-09,SQL Injection,192.168.8.221,UAE,Medium,HTTPS,Blocked,138,69
+SEC015,2026-08-11,Ransomware,192.168.2.117,UAE,High,SSH,Blocked,129,46
+SEC016,2026-06-02,DDoS,192.168.10.130,Germany,Critical,HTTP,Resolved,40,96
+SEC017,2026-09-29,Ransomware,192.168.0.154,India,Low,FTP,Successful,5,29
+SEC018,2026-06-07,Malware,192.168.3.15,United States,High,DNS,Resolved,21,22
+SEC019,2026-09-30,Port Scanning,192.168.2.33,Singapore,Medium,FTP,Blocked,141,43
+SEC020,2026-04-19,Malware,192.168.8.194,Singapore,Medium,HTTP,Investigating,80,103
+SEC021,2026-09-22,Port Scanning,192.168.7.31,United States,High,HTTP,Blocked,17,87
+SEC022,2026-04-23,Phishing,192.168.0.19,Singapore,Medium,HTTPS,Blocked,59,18
+SEC023,2026-05-02,Phishing,192.168.4.172,United Kingdom,High,HTTP,Blocked,139,34
+SEC024,2026-08-31,Port Scanning,192.168.3.201,United Kingdom,Critical,FTP,Investigating,49,25
+SEC025,2026-07-30,Phishing,192.168.7.222,Singapore,High,HTTPS,Blocked,26,16
+SEC026,2026-02-25,SQL Injection,192.168.3.50,United States,High,DNS,Resolved,115,36
+SEC027,2026-02-08,SQL Injection,192.168.7.207,Canada,Low,DNS,Blocked,26,13
+SEC028,2026-02-17,Port Scanning,192.168.3.43,United Kingdom,Critical,FTP,Resolved,124,55
+SEC029,2026-07-14,Ransomware,192.168.0.253,United Kingdom,Medium,SSH,Blocked,117,74
+SEC030,2026-10-12,SQL Injection,192.168.10.184,United Kingdom,High,HTTP,Resolved,49,76
+SEC031,2026-10-05,Brute Force,192.168.0.192,India,Critical,HTTPS,Investigating,13,150
+SEC032,2026-03-22,SQL Injection,192.168.0.246,Germany,Medium,HTTPS,Resolved,48,18
+SEC033,2026-07-26,DDoS,192.168.1.242,Germany,Low,HTTP,Resolved,149,153
+SEC034,2026-10-26,Phishing,192.168.9.134,India,High,SSH,Blocked,53,172
+SEC035,2026-03-09,Port Scanning,192.168.10.166,India,Medium,FTP,Blocked,81,19
+SEC036,2026-02-21,Phishing,192.168.1.138,United States,Medium,DNS,Successful,68,34
+SEC037,2026-07-09,Malware,192.168.4.41,United Kingdom,Critical,DNS,Resolved,78,157
+SEC038,2026-10-11,Ransomware,192.168.4.239,Singapore,High,HTTPS,Blocked,35,68
+SEC039,2026-03-21,Phishing,192.168.4.73,Germany,Critical,HTTP,Resolved,88,53
+SEC040,2026-09-08,Port Scanning,192.168.4.232,Canada,High,HTTPS,Blocked,24,163
+SEC041,2026-06-20,SQL Injection,192.168.2.164,India,High,HTTP,Blocked,114,142
+SEC042,2026-02-08,Port Scanning,192.168.2.140,UAE,Medium,SSH,Blocked,150,142
+SEC043,2026-07-06,Brute Force,192.168.0.231,India,Medium,HTTP,Blocked,64,171
+SEC044,2026-07-28,Phishing,192.168.9.192,United States,Medium,HTTP,Investigating,42,46
+SEC045,2026-06-20,SQL Injection,192.168.6.206,Singapore,Low,HTTP,Resolved,69,41
+SEC046,2026-01-20,Ransomware,192.168.7.57,United States,High,FTP,Blocked,90,79
+SEC047,2026-01-13,Ransomware,192.168.10.50,United Kingdom,High,SSH,Blocked,72,18
+SEC048,2026-07-24,Ransomware,192.168.10.252,Canada,Medium,DNS,Investigating,85,8
+SEC049,2026-10-25,Phishing,192.168.4.10,UAE,High,DNS,Blocked,112,89
+SEC050,2026-09-19,Port Scanning,192.168.1.99,Germany,High,HTTP,Blocked,66,12
+SEC051,2026-10-03,Port Scanning,192.168.10.185,Singapore,Medium,HTTP,Investigating,94,111
+SEC052,2026-11-16,Phishing,192.168.5.170,Canada,Critical,HTTPS,Resolved,77,130
+SEC053,2026-06-01,Malware,192.168.8.33,United States,High,FTP,Blocked,98,174
+SEC054,2026-06-04,Port Scanning,192.168.6.141,Canada,Critical,HTTPS,Investigating,78,74
+SEC055,2026-12-02,Brute Force,192.168.5.120,United Kingdom,Medium,FTP,Investigating,55,131
+SEC056,2026-03-28,SQL Injection,192.168.10.22,India,High,DNS,Successful,86,24
+SEC057,2026-06-08,Ransomware,192.168.3.207,United States,Critical,HTTP,Blocked,7,12
+SEC058,2026-02-07,Brute Force,192.168.7.107,Singapore,Critical,DNS,Investigating,50,179
+SEC059,2026-12-02,SQL Injection,192.168.0.229,Canada,Medium,HTTPS,Blocked,109,57
+SEC060,2026-08-26,Brute Force,192.168.0.143,United States,High,HTTPS,Resolved,117,35
+SEC061,2026-10-14,Ransomware,192.168.9.82,Canada,Medium,FTP,Investigating,130,110
+SEC062,2026-03-23,Ransomware,192.168.7.116,India,Critical,HTTP,Blocked,71,134
+SEC063,2026-02-09,SQL Injection,192.168.4.61,India,High,SSH,Blocked,82,139
+SEC064,2026-03-20,Phishing,192.168.3.17,United Kingdom,Low,FTP,Blocked,85,139
+SEC065,2026-08-04,SQL Injection,192.168.6.232,Canada,Medium,DNS,Blocked,6,148
+SEC066,2026-06-02,SQL Injection,192.168.6.219,Canada,Medium,FTP,Successful,138,140
+SEC067,2026-04-23,Ransomware,192.168.4.112,United Kingdom,High,HTTPS,Blocked,100,87
+SEC068,2026-03-26,Port Scanning,192.168.7.236,United States,High,DNS,Blocked,137,7
+SEC069,2026-02-12,SQL Injection,192.168.10.110,United States,Medium,FTP,Investigating,47,13
+SEC070,2026-06-17,Malware,192.168.5.195,United Kingdom,Medium,SSH,Blocked,108,65
+SEC071,2026-10-04,Ransomware,192.168.0.244,India,Low,HTTP,Blocked,18,167
+SEC072,2026-04-13,Phishing,192.168.0.160,United States,High,HTTP,Successful,33,122
+SEC073,2026-08-27,Port Scanning,192.168.4.197,India,Low,HTTP,Successful,30,42
+SEC074,2026-06-09,Malware,192.168.9.174,United Kingdom,Low,FTP,Blocked,51,20
+SEC075,2026-02-22,DDoS,192.168.4.218,Singapore,High,DNS,Investigating,31,145
+SEC076,2026-12-05,Ransomware,192.168.5.18,Germany,Low,SSH,Investigating,4,108
+SEC077,2026-07-05,Ransomware,192.168.10.229,Canada,Medium,FTP,Blocked,40,112
+SEC078,2026-05-19,Brute Force,192.168.9.207,Germany,High,FTP,Successful,120,112
+SEC079,2026-05-06,Ransomware,192.168.1.72,United Kingdom,High,HTTP,Blocked,119,146
+SEC080,2026-09-11,DDoS,192.168.5.47,United Kingdom,High,HTTP,Blocked,91,67
+SEC081,2026-05-22,Malware,192.168.8.3,Germany,Medium,HTTP,Investigating,22,62
+SEC082,2026-05-04,Port Scanning,192.168.7.166,Singapore,Medium,FTP,Investigating,115,5
+SEC083,2026-05-05,Phishing,192.168.4.170,Germany,Medium,SSH,Blocked,122,142
+SEC084,2026-10-09,DDoS,192.168.5.91,Singapore,Medium,FTP,Successful,70,79
+SEC085,2026-06-11,Malware,192.168.1.191,Germany,Low,HTTP,Resolved,50,56
+SEC086,2026-09-26,Port Scanning,192.168.9.73,UAE,Medium,HTTP,Resolved,76,59
+SEC087,2026-10-01,Malware,192.168.2.71,UAE,Low,HTTPS,Blocked,142,75
+SEC088,2026-09-09,Port Scanning,192.168.1.224,UAE,Critical,DNS,Investigating,73,121
+SEC089,2026-01-27,SQL Injection,192.168.4.241,Canada,Medium,FTP,Blocked,30,17
+SEC090,2026-01-28,SQL Injection,192.168.2.39,Canada,Medium,DNS,Investigating,78,22
+SEC091,2026-11-07,Brute Force,192.168.9.203,Germany,Low,HTTP,Resolved,134,98
+SEC092,2026-10-29,SQL Injection,192.168.6.79,Germany,Critical,DNS,Blocked,16,157
+SEC093,2026-11-17,Port Scanning,192.168.3.68,Singapore,Low,HTTPS,Resolved,41,62
+SEC094,2026-07-29,Brute Force,192.168.7.177,Germany,Medium,FTP,Blocked,75,9
+SEC095,2026-08-21,Brute Force,192.168.1.176,United States,Medium,SSH,Blocked,51,109
+SEC096,2026-05-17,Phishing,192.168.2.19,UAE,Medium,HTTP,Investigating,79,153
+SEC097,2026-08-13,Port Scanning,192.168.1.120,Singapore,High,SSH,Resolved,104,70
+SEC098,2026-11-03,DDoS,192.168.0.228,United Kingdom,Medium,SSH,Blocked,65,7
+SEC099,2026-10-22,Phishing,192.168.9.244,UAE,Low,SSH,Investigating,148,11
+SEC100,2026-11-30,Ransomware,192.168.7.235,India,High,HTTP,Blocked,150,112
